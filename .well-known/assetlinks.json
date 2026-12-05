@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "gr.hrbl84.moires",
+      "sha256_cert_fingerprints": [
+        "6C:6F:D8:6F:A9:8F:57:5B:A2:43:8B:AA:84:2D:A1:F2:75:E3:6A:63:D5:F7:4F:58:CD:0D:47:A5:14:9A:09:1F",
+        "54:DB:9E:FC:4E:43:AB:DB:51:B1:33:B0:FD:76:40:9E:C7:74:02:29:EB:35:A2:E2:5E:86:C4:CF:A1:14:D2:5B",
+        "4A:06:E0:B1:5F:50:F8:C9:75:46:71:E5:47:E2:27:E7:AC:80:30:8F:10:1B:BD:98:B2:4D:FE:E8:B5:CC:31:3F",
+        "B1:B3:E1:47:27:50:CA:E8:8A:AD:83:F3:89:79:20:15:9F:C4:80:88:A3:96:F3:02:42:F1:22:51:F7:3D:4E:A7"
+      ]
+    }
+  }
+]
