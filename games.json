@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "developerPage": "https://play.google.com/store/apps/dev?id=4711475723179552375",
+  "games": [
+    {
+      "package": "gr.hrbl84.moires",
+      "title": "Καφενείον οι Μοίρες",
+      "blurb": "Παίξε τάβλι",
+      "blurbEn": "Play backgammon",
+      "blurbRu": "Играй в нарды",
+      "icon": "games/moires.png"
+    },
+    {
+      "package": "gr.hrbl84.flipper_dungeon",
+      "title": "Flipper Dungeon",
+      "blurb": "Παίξε φλιπεράκι",
+      "blurbEn": "Play pinball",
+      "blurbRu": "Играй в пинбол",
+      "icon": "games/flipper_dungeon.png"
+    },
+    {
+      "package": "gr.hrbl84.medalmatch",
+      "title": "Medal Match",
+      "blurb": "Παίξε παζλ",
+      "blurbEn": "Play puzzles",
+      "blurbRu": "Играй в головоломки",
+      "icon": "games/medalmatch.png"
+    }
+  ]
+}
